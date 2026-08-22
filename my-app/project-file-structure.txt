@@ -1,0 +1,50 @@
+Дерево файлов проекта (my-app):
+
+my-app/
+├─ next-env.d.ts
+├─ next.config.mjs
+├─ package.json
+├─ postcss.config.mjs
+├─ README.md
+├─ tailwind.config.ts
+├─ tsconfig.json
+└─ src/
+   └─ app/
+      ├─ globals.css
+      ├─ layout.tsx
+      ├─ page.tsx
+      └─ fonts/
+         └─ (шрифты и файлы в папке `fonts`)
+
+Примечание: дерево построено на основе текущего состояния рабочей области. Если нужно включить скрытые/дополнительные файлы, скажите — обновлю файл.
+
+my-app/
+├─ next-env.d.ts
+├─ next.config.mjs
+├─ package.json
+├─ postcss.config.mjs
+├─ README.md
+├─ tailwind.config.ts
+├─ tsconfig.json
+└─ src/
+   ├─ app/
+   │  ├─ globals.css
+   │  ├─ layout.tsx
+   │  ├─ page.tsx                    # ← главная страница, здесь рендерим рулетку
+   │  └─ fonts/
+   │
+   ├─ types/
+   │  └─ exam.ts                     # Типы: Ticket, Question, ExamSession, Answer
+   │
+   ├─ lib/
+   │  └─ mock-data.ts                # Временные тестовые билеты (2-3 шт с реальным текстом)
+   │
+   ├─ components/
+   │  └─ roulette/
+   │     ├─ TicketRoulette.tsx       # Главный компонент-обёртка (state, логика)
+   │     ├─ RouletteWheel.tsx        # Визуальная часть — само "колесо"/лента с числами
+   │     ├─ RouletteButton.tsx       # Кнопка "Крутить" (с disabled-состоянием во время анимации)
+   │     └─ SelectedTicketCard.tsx   # Карточка с результатом после остановки рулетки
+   │
+   └─ hooks/
+      └─ useRoulette.ts              # Кастомный хук: логика рандомного выбора + управление анимацией
