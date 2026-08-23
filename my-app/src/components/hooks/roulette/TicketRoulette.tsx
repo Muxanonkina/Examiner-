@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
-import { useRoulette } from '@/hooks/useRoulette';
+import { useRoulette } from '@/components/hooks/hooks/useRoulette';
 import type { Ticket } from '@/types/exam';
 import { RouletteWheel } from './RouletteWheel';
 import { RouletteButton } from './RouletteButton';
